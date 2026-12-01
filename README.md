@@ -5,8 +5,8 @@
 
 Operate a [ChatRail](https://www.chatrail.dev) workspace from Claude, Cursor, VS Code and any other
 [Model Context Protocol](https://modelcontextprotocol.io) client. Check the health of your WhatsApp
-connections, look up groups, trace why a message failed, manage scheduled messages and replay
-webhook deliveries without leaving your editor.
+connections, look up groups, [trace why a message failed](https://www.chatrail.dev/guides/whatsapp-sent-delivered-read), manage scheduled messages and replay
+[webhook deliveries](https://www.chatrail.dev/webhooks) without leaving your editor.
 
 ChatRail is a WhatsApp API for developers: send and receive WhatsApp messages over HTTP from a number
 you already have. See the [MCP documentation](https://www.chatrail.dev/mcp) for the full reference.
@@ -17,6 +17,8 @@ you already have. See the [MCP documentation](https://www.chatrail.dev/mcp) for 
 - Tools that change state return a preview first and apply only when called again with
   `confirm: true`.
 - Every call is scoped to one workspace and recorded in its audit log.
+
+How ChatRail handles data more widely is on the [security page](https://www.chatrail.dev/security).
 
 ## Two ways to connect
 
@@ -140,7 +142,8 @@ hosted server and should be refreshed when the hosted tools change.
 
 ChatRail publishes a skill file that tells an agent when to use ChatRail, what a person has to set
 up, how to send and receive, and the rules for sending. This MCP server operates a workspace and
-cannot send messages, so the skill points to the REST API for sending.
+cannot send messages, so the skill points to the REST API for sending. The skill is also
+[listed on Agensi](https://www.chatrail.dev/blog/whatsapp-skill-ai-agents-agensi).
 
 Give your agent this line:
 
@@ -168,6 +171,10 @@ The canonical file is https://www.chatrail.dev/SKILL.md. A copy lives in this re
 
 - Website: <https://www.chatrail.dev>
 - MCP docs: <https://www.chatrail.dev/mcp>
+- Documentation: <https://www.chatrail.dev/docs>
+- Webhooks: <https://www.chatrail.dev/webhooks>
+- Listing WhatsApp groups: <https://www.chatrail.dev/guides/list-whatsapp-groups>
+- Compared with other WhatsApp APIs: <https://www.chatrail.dev/compare>
 - API reference: <https://www.chatrail.dev/api-reference>
 - Authentication: <https://www.chatrail.dev/auth.md>
 - Agent skill: <https://www.chatrail.dev/SKILL.md>
